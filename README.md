@@ -131,3 +131,4 @@ All the members must use their own cameras so, for each member's camera, provide
 ### 6. CI/CD Pipeline, Local Testing and Bonus Point
 - **Automated Workflow:** GitHub Actions will execute `main.py` and compile `report.tex` into `report.pdf` upon pushing to `main`.
 - **Local Docker Testing:** It is strongly recommended to test your code locally using the provided Docker environment before pushing to ensure pipeline compatibility.
+- testing workflow
